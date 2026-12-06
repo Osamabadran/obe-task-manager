@@ -5,7 +5,7 @@ A simple, offline-friendly daily planner. Pure HTML, no build step.
 ## Good to know
 
 - Your ticks and tasks are saved in the browser on each device. They do not sync between phone and computer.
-- This copy starts fresh. Ticks from the earlier Claude link do not carry over.
+- This copy starts fresh.
 - Clearing browser data erases the saved tasks.
 
 ## What the app does
